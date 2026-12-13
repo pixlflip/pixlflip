@@ -13,7 +13,12 @@ Things I've made or work on:
   <img src="https://streak-stats.demolab.com/?user=pixlflip&theme=merko&hide_border=true" height="165" alt="GitHub streak" />
 </p>
 
-<img src="https://raw.githubusercontent.com/pixlflip/pixlflip/stats/tokens.svg" width="100%" alt="AI token usage" />
+<a href="https://tokenmaxxing.sh/pixlflip">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://tokenmaxxing.sh/card/pixlflip.svg?theme=dark">
+    <img src="https://tokenmaxxing.sh/card/pixlflip.svg?theme=light" alt="pixlflip's tokenmaxxing stats" width="600">
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pixlflip/pixlflip/output/github-snake-dark.svg" />
